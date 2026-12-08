@@ -53,7 +53,7 @@ LLM_TEMPERATURE = 0.1
 # ---------------------------------------------------------------------------
 # MLflow
 # ---------------------------------------------------------------------------
-DATABRICKS_USER = os.getenv("DATABRICKS_USER", "<your-databricks-email>")
+DATABRICKS_USER = os.getenv("DATABRICKS_USER", "my-databricks-email-placeholder")
 EXPERIMENT_PATH = os.getenv(
     "MLFLOW_EXPERIMENT_PATH",
     f"/Users/{DATABRICKS_USER}/genai_airbnb/airbnb_rag",
