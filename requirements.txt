@@ -1,0 +1,7 @@
+databricks-langchain==0.23.0
+langchain==1.2.10
+langchain-core==1.9.2
+langgraph==1.0.10
+langgraph-prebuilt==1.0.8
+mlflow==3.19.0
+databricks-ai-search==0.85
